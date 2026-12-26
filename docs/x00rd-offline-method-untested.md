@@ -86,7 +86,9 @@ python3 test_crypto.py
 ## Hard requirements & caveats
 
 - Requires the device's **exact** stock `boot.img` for the Magisk patch —
-  wrong variant/build = bootloop.
+  wrong variant/build = bootloop. For `WW_X00PD 15.00.2007.122`, extract it
+  from the archived firmware linked in the main README
+  ([Getting the stock firmware](../README.md#getting-the-stock-firmware)).
 - Requires `fastboot oem enable_unlock_once` to be honored by your bootloader.
 - Requires a working root method for the final `setprop` step (the app itself
   does **not** root the device and does **not** use `su`).

@@ -140,8 +140,26 @@ firmware matches your build. The matching full-OTA for this unit was
   (`3.18.71-perf-g5728bb9 … Fri Jun 19 10:17:53 CST 2020`) — the strongest proof
 - `boot.img` SHA-256 (this build): `099818b84b20aa18929693d94fc7a69d68dda74aaee04a4357c516d57d8347b3`
 
-The firmware ZIP itself is **not** redistributed here (see
-[What is *not* in this repo](#what-is-not-in-this-repo)).
+### Getting the stock firmware
+
+The matching full-OTA is **not** stored in this Git repo (it is proprietary
+ASUS property and far exceeds GitHub's file-size limit). A copy has been
+archived by the device owner at the Internet Archive:
+
+- **Download:** <https://archive.org/download/x00p-archive/firmwares/stock-rom/UL-ASUS_X00P-WW-15.00.2007.122-user.zip>
+- Size: `2204291809` bytes (~2.05 GiB)
+- **SHA-256 (full ZIP):** `0c1e7377d13bbf6681468cf77d4814f5df8eadbeed3a92310a2c57304eeb1a12`
+
+After downloading, verify before use:
+
+```bash
+sha256sum UL-ASUS_X00P-WW-15.00.2007.122-user.zip
+# expect: 0c1e7377d13bbf6681468cf77d4814f5df8eadbeed3a92310a2c57304eeb1a12
+```
+
+> Only use firmware that matches **your** device's exact build. This image is
+> for `WW_X00PD 15.00.2007.122`; flashing a mismatched build can bootloop or
+> brick the device.
 
 ---
 
@@ -166,8 +184,10 @@ Full credit for that tool goes to **[@ekosetiawan55](https://github.com/ekosetia
 ## What is *not* in this repo
 
 - **ASUS stock firmware** (`UL-ASUS_X00P-*.zip`) — it is proprietary ASUS
-  property, too large for GitHub, and must not be redistributed. Download the
-  build that exactly matches your device from ASUS / a trusted mirror.
+  property and too large for GitHub, so it is not committed here. The owner's
+  archived copy and its SHA-256 are linked in
+  [Getting the stock firmware](#getting-the-stock-firmware); use the build that
+  exactly matches your device.
 - **Your device identifiers** (serial, ISN, IMEI) — keep them private.
 
 ---
