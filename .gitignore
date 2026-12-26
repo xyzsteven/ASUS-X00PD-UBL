@@ -1,0 +1,16 @@
+# Large / binary / proprietary artifacts — never commit
+*.zip
+*.apk
+*.img
+*.bin
+*.mbn
+
+# Original Indonesian loose source guides (superseded by English docs/)
+ZA550KL Unlock Bootloader Guide.md
+Panduan Unlock Bootloader ZA550KL.md
+
+# Local scratch
+scratchpad/
+
+# Exception: keep the vendored upstream prebuilt APK (hash-verified mirror)
+!third_party/ASUS_X00RD_ubl_tool/paket-publik-za550kl-offline-unlock/offline-unlock.apk

@@ -1,0 +1,3 @@
+upstream HEAD: e98bd26e49d1195dec5082ab4de0195a69386138
+Vendored from https://github.com/ekosetiawan55/ASUS_X00RD_ubl_tool at commit e98bd26e49d1195dec5082ab4de0195a69386138 on 2026-12-26.
+Prebuilt APK and other binaries were intentionally excluded; build from source per that folder's README.
